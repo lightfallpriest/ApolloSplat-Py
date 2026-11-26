@@ -474,7 +474,7 @@ The assignment/micro-project structure, evaluation methodology, and coverage-con
 
 ### **Author**
 
-Ayushman M. (https://github.com/infinitepriest)  
+Ayushman M. (https://github.com/lightfallpriest)  
 M.S. Robotics & Autonomous Systems (MAE)  
 Arizona State University
 
